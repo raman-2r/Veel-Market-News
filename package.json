@@ -1,0 +1,27 @@
+{
+  "name": "veel-market-news",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "collect": "node --env-file-if-exists=.env collect.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.0.0",
+    "@as-integrations/express5": "^1.0.0",
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "graphql": "^16.11.0",
+    "pg": "^8.23.1",
+    "robots-parser": "^3.1.2",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1"
+  }
+}

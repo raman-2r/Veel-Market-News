@@ -1,0 +1,77 @@
+[
+  {
+    "nicheId": "019f8d50-6c7b-7241-a720-6274e9bd765e",
+    "nicheName": "Food & Beverage",
+    "country": "US",
+    "brand": "Daily Coffee News",
+    "url": "https://dailycoffeenews.com/feed/"
+  },
+  {
+    "nicheId": "019f8d50-6c7b-7241-a720-6274e9bd765e",
+    "nicheName": "Food & Beverage",
+    "country": "US",
+    "brand": "Sprudge",
+    "url": "https://sprudge.com/feed"
+  },
+  {
+    "nicheId": "019f8d50-6c7b-7241-a720-6274e9bd765e",
+    "nicheName": "Food & Beverage",
+    "country": "US",
+    "brand": "Perfect Daily Grind",
+    "url": "https://perfectdailygrind.com/feed/"
+  },
+  {
+    "nicheId": "019f8d50-6c7b-7241-a720-6274e9bd765e",
+    "nicheName": "Food & Beverage",
+    "country": "US",
+    "brand": "Barista Magazine",
+    "url": "https://www.baristamagazine.com/feed/"
+  },
+  {
+    "nicheId": "019f8d50-6c7b-7241-a720-6274e9bd765e",
+    "nicheName": "Food & Beverage",
+    "country": "US",
+    "brand": "QSR Magazine",
+    "url": "https://www.qsrmagazine.com/feed/",
+    "match": "\\b(coffee|caf[e\u00e9]s?|espresso|latte|barista|cold brew|matcha|roast(er|ery)?)\\b"
+  },
+  {
+    "nicheId": "019f8d50-6c7b-7241-a720-6274e9bd765e",
+    "nicheName": "Food & Beverage",
+    "country": "US",
+    "brand": "Nation's Restaurant News",
+    "url": "https://www.nrn.com/rss.xml",
+    "match": "\\b(coffee|caf[e\u00e9]s?|espresso|latte|barista|cold brew|matcha|roast(er|ery)?)\\b"
+  },
+  {
+    "nicheId": "019f8d50-6c7b-7241-a720-6274e9bd765e",
+    "nicheName": "Food & Beverage",
+    "country": "US",
+    "brand": "Restaurant Dive",
+    "url": "https://www.restaurantdive.com/feeds/news/",
+    "match": "\\b(coffee|caf[e\u00e9]s?|espresso|latte|barista|cold brew|matcha|roast(er|ery)?)\\b"
+  },
+  {
+    "nicheId": "2538314e-c1de-4edf-a149-49f75cc2cb04",
+    "nicheName": "Food & Cooking",
+    "country": "US",
+    "brand": "Food Business News",
+    "url": "https://www.foodbusinessnews.net/rss/articles",
+    "match": "\\b(coffee|caf[e\u00e9]s?|espresso|latte|barista|cold brew|matcha|roast(er|ery)?)\\b"
+  },
+  {
+    "nicheId": "2538314e-c1de-4edf-a149-49f75cc2cb04",
+    "nicheName": "Food & Cooking",
+    "country": "US",
+    "brand": "Food Dive",
+    "url": "https://www.fooddive.com/feeds/news/",
+    "match": "\\b(coffee|caf[e\u00e9]s?|espresso|latte|barista|cold brew|matcha|roast(er|ery)?)\\b"
+  },
+  {
+    "nicheId": "2538314e-c1de-4edf-a149-49f75cc2cb04",
+    "nicheName": "Food & Cooking",
+    "country": "US",
+    "brand": "Daily Coffee News",
+    "url": "https://dailycoffeenews.com/feed/"
+  }
+]
